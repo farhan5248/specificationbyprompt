@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 244" width="760" height="244" font-size="12" role="img" aria-labelledby="t d">
+<title id="t">Effort and feedback per day</title>
+<desc id="d">Four small column charts for 2 to 7 December: prompts typed by the human (366 in total), agent tool calls (2,800), local Maven test runs (236) and CI runs (101).</desc>
+<style>
+.bg{fill:#ffffff}.ink{fill:#191919}.ink2{fill:#666666}.grid{stroke:#e7e7e7;stroke-width:1}.axis{stroke:#c2c2c2;stroke-width:1}
+.s1{fill:#257de0}.s2{fill:#f47230}.track{fill:#f3f3f3}
+text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme: dark){.bg{fill:#191919}.ink{fill:#efefef}.ink2{fill:#9c9c9c}.grid{stroke:#303030}.axis{stroke:#474747}.s1{fill:#338ced}.s2{fill:#e76624}.track{fill:#242424}}
+</style>
+<rect class="bg" x="0" y="0" width="760" height="244" rx="6"/>
+<text class="ink" x="16.0" y="24.0" font-size="14" text-anchor="start" font-weight="bold">Effort and feedback per day</text>
+<text class="ink2" x="16.0" y="42.0" font-size="12" text-anchor="start">Each panel has its own scale; a day runs until 05:00 the next morning</text>
+<text class="ink" x="22.0" y="64.0" font-size="11.5" text-anchor="start" font-weight="600">Human prompts</text>
+<line class="axis" x1="22" y1="198" x2="186" y2="198"/>
+<path class="s1" d="M27.7,198.0 V172.1 Q27.7,168.1 31.7,168.1 H39.7 Q43.7,168.1 43.7,172.1 V198.0 Z"/>
+<text class="ink2" x="35.7" y="164.1" font-size="10.5" text-anchor="middle">29</text>
+<text class="ink2" x="35.7" y="212.0" font-size="10.5" text-anchor="middle">W 2</text>
+<path class="s1" d="M55.0,198.0 V106.2 Q55.0,102.2 59.0,102.2 H67.0 Q71.0,102.2 71.0,106.2 V198.0 Z"/>
+<text class="ink2" x="63.0" y="98.2" font-size="10.5" text-anchor="middle">93</text>
+<text class="ink2" x="63.0" y="212.0" font-size="10.5" text-anchor="middle">T 3</text>
+<path class="s1" d="M82.3,198.0 V156.7 Q82.3,152.7 86.3,152.7 H94.3 Q98.3,152.7 98.3,156.7 V198.0 Z"/>
+<text class="ink2" x="90.3" y="148.7" font-size="10.5" text-anchor="middle">44</text>
+<text class="ink2" x="90.3" y="212.0" font-size="10.5" text-anchor="middle">F 4</text>
+<path class="s1" d="M109.7,198.0 V100.0 Q109.7,96.0 113.7,96.0 H121.7 Q125.7,96.0 125.7,100.0 V198.0 Z"/>
+<text class="ink2" x="117.7" y="92.0" font-size="10.5" text-anchor="middle">99</text>
+<text class="ink2" x="117.7" y="212.0" font-size="10.5" text-anchor="middle">S 5</text>
+<path class="s1" d="M137.0,198.0 V120.6 Q137.0,116.6 141.0,116.6 H149.0 Q153.0,116.6 153.0,120.6 V198.0 Z"/>
+<text class="ink2" x="145.0" y="112.6" font-size="10.5" text-anchor="middle">79</text>
+<text class="ink2" x="145.0" y="212.0" font-size="10.5" text-anchor="middle">S 6</text>
+<path class="s1" d="M164.3,198.0 V179.3 Q164.3,175.3 168.3,175.3 H176.3 Q180.3,175.3 180.3,179.3 V198.0 Z"/>
+<text class="ink2" x="172.3" y="171.3" font-size="10.5" text-anchor="middle">22</text>
+<text class="ink2" x="172.3" y="212.0" font-size="10.5" text-anchor="middle">M 7</text>
+<text class="ink2" x="22.0" y="230.0" font-size="11" text-anchor="start">total 366</text>
+<text class="ink" x="208.0" y="64.0" font-size="11.5" text-anchor="start" font-weight="600">Agent tool calls</text>
+<line class="axis" x1="208" y1="198" x2="372" y2="198"/>
+<path class="s1" d="M213.7,198.0 V189.5 Q213.7,185.5 217.7,185.5 H225.7 Q229.7,185.5 229.7,189.5 V198.0 Z"/>
+<text class="ink2" x="221.7" y="181.5" font-size="10.5" text-anchor="middle">96</text>
+<text class="ink2" x="221.7" y="212.0" font-size="10.5" text-anchor="middle">W 2</text>
+<path class="s1" d="M241.0,198.0 V130.7 Q241.0,126.7 245.0,126.7 H253.0 Q257.0,126.7 257.0,130.7 V198.0 Z"/>
+<text class="ink2" x="249.0" y="122.7" font-size="10.5" text-anchor="middle">547</text>
+<text class="ink2" x="249.0" y="212.0" font-size="10.5" text-anchor="middle">T 3</text>
+<path class="s1" d="M268.3,198.0 V156.8 Q268.3,152.8 272.3,152.8 H280.3 Q284.3,152.8 284.3,156.8 V198.0 Z"/>
+<text class="ink2" x="276.3" y="148.8" font-size="10.5" text-anchor="middle">347</text>
+<text class="ink2" x="276.3" y="212.0" font-size="10.5" text-anchor="middle">F 4</text>
+<path class="s1" d="M295.7,198.0 V100.0 Q295.7,96.0 299.7,96.0 H307.7 Q311.7,96.0 311.7,100.0 V198.0 Z"/>
+<text class="ink2" x="303.7" y="92.0" font-size="10.5" text-anchor="middle">783</text>
+<text class="ink2" x="303.7" y="212.0" font-size="10.5" text-anchor="middle">S 5</text>
+<path class="s1" d="M323.0,198.0 V138.4 Q323.0,134.4 327.0,134.4 H335.0 Q339.0,134.4 339.0,138.4 V198.0 Z"/>
+<text class="ink2" x="331.0" y="130.4" font-size="10.5" text-anchor="middle">488</text>
+<text class="ink2" x="331.0" y="212.0" font-size="10.5" text-anchor="middle">S 6</text>
+<path class="s1" d="M350.3,198.0 V131.8 Q350.3,127.8 354.3,127.8 H362.3 Q366.3,127.8 366.3,131.8 V198.0 Z"/>
+<text class="ink2" x="358.3" y="123.8" font-size="10.5" text-anchor="middle">539</text>
+<text class="ink2" x="358.3" y="212.0" font-size="10.5" text-anchor="middle">M 7</text>
+<text class="ink2" x="208.0" y="230.0" font-size="11" text-anchor="start">total 2,800</text>
+<text class="ink" x="394.0" y="64.0" font-size="11.5" text-anchor="start" font-weight="600">Local Maven test runs</text>
+<line class="axis" x1="394" y1="198" x2="558" y2="198"/>
+<rect class="s1" x="399.7" y="194.6" width="16" height="3.4"/>
+<text class="ink2" x="407.7" y="190.6" font-size="10.5" text-anchor="middle">3</text>
+<text class="ink2" x="407.7" y="212.0" font-size="10.5" text-anchor="middle">W 2</text>
+<path class="s1" d="M427.0,198.0 V159.4 Q427.0,155.4 431.0,155.4 H439.0 Q443.0,155.4 443.0,159.4 V198.0 Z"/>
+<text class="ink2" x="435.0" y="151.4" font-size="10.5" text-anchor="middle">38</text>
+<text class="ink2" x="435.0" y="212.0" font-size="10.5" text-anchor="middle">T 3</text>
+<path class="s1" d="M454.3,198.0 V144.8 Q454.3,140.8 458.3,140.8 H466.3 Q470.3,140.8 470.3,144.8 V198.0 Z"/>
+<text class="ink2" x="462.3" y="136.8" font-size="10.5" text-anchor="middle">51</text>
+<text class="ink2" x="462.3" y="212.0" font-size="10.5" text-anchor="middle">F 4</text>
+<path class="s1" d="M481.7,198.0 V100.0 Q481.7,96.0 485.7,96.0 H493.7 Q497.7,96.0 497.7,100.0 V198.0 Z"/>
+<text class="ink2" x="489.7" y="92.0" font-size="10.5" text-anchor="middle">91</text>
+<text class="ink2" x="489.7" y="212.0" font-size="10.5" text-anchor="middle">S 5</text>
+<path class="s1" d="M509.0,198.0 V160.5 Q509.0,156.5 513.0,156.5 H521.0 Q525.0,156.5 525.0,160.5 V198.0 Z"/>
+<text class="ink2" x="517.0" y="152.5" font-size="10.5" text-anchor="middle">37</text>
+<text class="ink2" x="517.0" y="212.0" font-size="10.5" text-anchor="middle">S 6</text>
+<path class="s1" d="M536.3,198.0 V184.1 Q536.3,180.1 540.3,180.1 H548.3 Q552.3,180.1 552.3,184.1 V198.0 Z"/>
+<text class="ink2" x="544.3" y="176.1" font-size="10.5" text-anchor="middle">16</text>
+<text class="ink2" x="544.3" y="212.0" font-size="10.5" text-anchor="middle">M 7</text>
+<text class="ink2" x="394.0" y="230.0" font-size="11" text-anchor="start">total 236</text>
+<text class="ink" x="580.0" y="64.0" font-size="11.5" text-anchor="start" font-weight="600">CI runs (snapshot + release)</text>
+<line class="axis" x1="580" y1="198" x2="744" y2="198"/>
+<path class="s1" d="M585.7,198.0 V182.4 Q585.7,178.4 589.7,178.4 H597.7 Q601.7,178.4 601.7,182.4 V198.0 Z"/>
+<text class="ink2" x="593.7" y="174.4" font-size="10.5" text-anchor="middle">5</text>
+<text class="ink2" x="593.7" y="212.0" font-size="10.5" text-anchor="middle">W 2</text>
+<path class="s1" d="M613.0,198.0 V139.2 Q613.0,135.2 617.0,135.2 H625.0 Q629.0,135.2 629.0,139.2 V198.0 Z"/>
+<text class="ink2" x="621.0" y="131.2" font-size="10.5" text-anchor="middle">16</text>
+<text class="ink2" x="621.0" y="212.0" font-size="10.5" text-anchor="middle">T 3</text>
+<path class="s1" d="M640.3,198.0 V131.4 Q640.3,127.4 644.3,127.4 H652.3 Q656.3,127.4 656.3,131.4 V198.0 Z"/>
+<text class="ink2" x="648.3" y="123.4" font-size="10.5" text-anchor="middle">18</text>
+<text class="ink2" x="648.3" y="212.0" font-size="10.5" text-anchor="middle">F 4</text>
+<path class="s1" d="M667.7,198.0 V135.3 Q667.7,131.3 671.7,131.3 H679.7 Q683.7,131.3 683.7,135.3 V198.0 Z"/>
+<text class="ink2" x="675.7" y="127.3" font-size="10.5" text-anchor="middle">17</text>
+<text class="ink2" x="675.7" y="212.0" font-size="10.5" text-anchor="middle">S 5</text>
+<path class="s1" d="M695.0,198.0 V100.0 Q695.0,96.0 699.0,96.0 H707.0 Q711.0,96.0 711.0,100.0 V198.0 Z"/>
+<text class="ink2" x="703.0" y="92.0" font-size="10.5" text-anchor="middle">26</text>
+<text class="ink2" x="703.0" y="212.0" font-size="10.5" text-anchor="middle">S 6</text>
+<path class="s1" d="M722.3,198.0 V127.5 Q722.3,123.5 726.3,123.5 H734.3 Q738.3,123.5 738.3,127.5 V198.0 Z"/>
+<text class="ink2" x="730.3" y="119.5" font-size="10.5" text-anchor="middle">19</text>
+<text class="ink2" x="730.3" y="212.0" font-size="10.5" text-anchor="middle">M 7</text>
+<text class="ink2" x="580.0" y="230.0" font-size="11" text-anchor="start">total 101</text>
+</svg>
