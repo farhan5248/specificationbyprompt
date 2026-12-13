@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-size="12" role="img" aria-labelledby="t d">
+<title id="t">Lines added and removed, by kind of file</title>
+<desc id="d">Two-sided bar chart. 47,226 lines were added and 70,561 removed across seven repositories, counted as whole files. 22,472 of the added and 22,496 of the removed lines are in files that moved to a renamed project, almost all of them unchanged. Hand-written code and tests generated from the specs make up most of both sides; the graph model file lost 15,365 lines and gained 1,995.</desc>
+<style>
+.bg{fill:#ffffff}.ink{fill:#191919}.ink2{fill:#666666}.grid{stroke:#e7e7e7;stroke-width:1}.axis{stroke:#c2c2c2;stroke-width:1}
+.s1{fill:#257de0}.s2{fill:#f47230}.s1l{fill:#a8cdf4}.s2l{fill:#fac6ab}.track{fill:#f3f3f3}
+text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme: dark){.bg{fill:#191919}.ink{fill:#efefef}.ink2{fill:#9c9c9c}.grid{stroke:#303030}.axis{stroke:#474747}.s1{fill:#338ced}.s2{fill:#e76624}.s1l{fill:#1f4f84}.s2l{fill:#7c3b1a}.track{fill:#242424}}
+</style>
+<rect class="bg" x="0" y="0" width="760" height="420" rx="6"/>
+<text class="ink" x="16.0" y="24.0" font-size="14" text-anchor="start" font-weight="bold">Lines added and removed, by kind of file</text>
+<text class="ink2" x="16.0" y="42.0" font-size="11.5" text-anchor="start">All seven repositories, end of 7 December vs. end of 12 December, counted as whole files</text>
+<rect class="s2" x="16" y="56" width="14" height="10" rx="2"/>
+<text class="ink2" x="36.0" y="65.0" font-size="12" text-anchor="start">Lines removed</text>
+<rect class="s1" x="140" y="56" width="14" height="10" rx="2"/>
+<text class="ink2" x="160.0" y="65.0" font-size="12" text-anchor="start">Lines added</text>
+<rect class="s2l" x="264" y="56" width="14" height="10" rx="2"/>
+<rect class="s1l" x="280" y="56" width="14" height="10" rx="2"/>
+<text class="ink2" x="300.0" y="65.0" font-size="12" text-anchor="start">of which: files that moved to a renamed project</text>
+<text class="ink" x="16.0" y="99.0" font-size="12" text-anchor="start">Hand-written test code</text>
+<rect class="s2l" x="328.4" y="88" width="110.6" height="14"/>
+<path class="s2" d="M326.4,88 H243.0 Q239.0,88 239.0,92 V98 Q239.0,102 243.0,102 H326.4 Z"/>
+<rect class="s1l" x="441.0" y="88" width="110.7" height="14"/>
+<path class="s1" d="M553.7,88 H600.1 Q604.1,88 604.1,92 V98 Q604.1,102 600.1,102 H553.7 Z"/>
+<text class="ink2" x="233.0" y="99.0" font-size="11" text-anchor="end">16,321</text>
+<text class="ink2" x="610.1" y="99.0" font-size="11" text-anchor="start">13,308</text>
+<text class="ink" x="16.0" y="125.0" font-size="12" text-anchor="start">Hand-written main code</text>
+<rect class="s2l" x="367.5" y="114" width="71.5" height="14"/>
+<path class="s2" d="M365.5,114 H250.3 Q246.3,114 246.3,118 V124 Q246.3,128 250.3,128 H365.5 Z"/>
+<rect class="s1l" x="441.0" y="114" width="71.5" height="14"/>
+<path class="s1" d="M514.5,114 H602.6 Q606.6,114 606.6,118 V124 Q606.6,128 602.6,128 H514.5 Z"/>
+<text class="ink2" x="240.3" y="125.0" font-size="11" text-anchor="end">15,729</text>
+<text class="ink2" x="612.6" y="125.0" font-size="11" text-anchor="start">13,511</text>
+<text class="ink" x="16.0" y="151.0" font-size="12" text-anchor="start">Tests generated from the specs</text>
+<rect class="s2l" x="376.9" y="140" width="62.1" height="14"/>
+<path class="s2" d="M374.9,140 H267.2 Q263.2,140 263.2,144 V150 Q263.2,154 267.2,154 H374.9 Z"/>
+<rect class="s1l" x="441.0" y="140" width="62.1" height="14"/>
+<path class="s1" d="M505.1,140 H580.1 Q584.1,140 584.1,144 V150 Q584.1,154 580.1,154 H505.1 Z"/>
+<text class="ink2" x="257.2" y="151.0" font-size="11" text-anchor="end">14,349</text>
+<text class="ink2" x="590.1" y="151.0" font-size="11" text-anchor="start">11,681</text>
+<text class="ink" x="16.0" y="177.0" font-size="12" text-anchor="start">Graph model file</text>
+<path class="s2" d="M439.0,166 H254.7 Q250.7,166 250.7,170 V176 Q250.7,180 254.7,180 H439.0 Z"/>
+<path class="s1" d="M441.0,166 H461.4 Q465.4,166 465.4,170 V176 Q465.4,180 461.4,180 H441.0 Z"/>
+<text class="ink2" x="244.7" y="177.0" font-size="11" text-anchor="end">15,365</text>
+<text class="ink2" x="471.4" y="177.0" font-size="11" text-anchor="start">1,995</text>
+<text class="ink" x="16.0" y="203.0" font-size="12" text-anchor="start">Specs: test suites</text>
+<path class="s2" d="M439.0,192 H392.5 Q388.5,192 388.5,196 V202 Q388.5,206 392.5,206 H439.0 Z"/>
+<path class="s1" d="M441.0,192 H475.3 Q479.3,192 479.3,196 V202 Q479.3,206 475.3,206 H441.0 Z"/>
+<text class="ink2" x="382.5" y="203.0" font-size="11" text-anchor="end">4,120</text>
+<text class="ink2" x="485.3" y="203.0" font-size="11" text-anchor="start">3,127</text>
+<text class="ink" x="16.0" y="229.0" font-size="12" text-anchor="start">Build, CI and deploy config</text>
+<rect class="s2l" x="411.5" y="218" width="27.5" height="14"/>
+<path class="s2" d="M409.5,218 H399.0 Q395.0,218 395.0,222 V228 Q395.0,232 399.0,232 H409.5 Z"/>
+<rect class="s1l" x="441.0" y="218" width="27.3" height="14"/>
+<rect class="s1" x="470.3" y="218" width="2.9" height="14"/>
+<text class="ink2" x="389.0" y="229.0" font-size="11" text-anchor="end">3,590</text>
+<text class="ink2" x="479.2" y="229.0" font-size="11" text-anchor="start">2,630</text>
+<text class="ink" x="16.0" y="255.0" font-size="12" text-anchor="start">Specs: step objects</text>
+<path class="s2" d="M439.0,244 H436.9 Q432.9,244 432.9,248 V254 Q432.9,258 436.9,258 H439.0 Z"/>
+<rect class="s1" x="441.0" y="244" width="4.7" height="14"/>
+<text class="ink2" x="426.9" y="255.0" font-size="11" text-anchor="end">500</text>
+<text class="ink2" x="451.7" y="255.0" font-size="11" text-anchor="start">386</text>
+<text class="ink" x="16.0" y="281.0" font-size="12" text-anchor="start">Docs and skills</text>
+<rect class="s2" x="435.3" y="270" width="3.7" height="14"/>
+<rect class="s1" x="441.0" y="270" width="3.8" height="14"/>
+<text class="ink2" x="429.3" y="281.0" font-size="11" text-anchor="end">299</text>
+<text class="ink2" x="450.8" y="281.0" font-size="11" text-anchor="start">308</text>
+<text class="ink" x="16.0" y="307.0" font-size="12" text-anchor="start">Other</text>
+<rect class="s2l" x="435.7" y="296" width="3.3" height="14"/>
+<rect class="s1l" x="441.0" y="296" width="3.2" height="14"/>
+<text class="ink2" x="429.7" y="307.0" font-size="11" text-anchor="end">271</text>
+<text class="ink2" x="450.2" y="307.0" font-size="11" text-anchor="start">263</text>
+<text class="ink" x="16.0" y="333.0" font-size="12" text-anchor="start">Editor extension config</text>
+<rect class="s2" x="438.0" y="322" width="1.0" height="14"/>
+<rect class="s1" x="441.0" y="322" width="1.0" height="14"/>
+<text class="ink2" x="432.0" y="333.0" font-size="11" text-anchor="end">11</text>
+<text class="ink2" x="448.0" y="333.0" font-size="11" text-anchor="start">11</text>
+<text class="ink" x="16.0" y="359.0" font-size="12" text-anchor="start">Specs generated from the graph model</text>
+<rect class="s2" x="438.0" y="348" width="1.0" height="14"/>
+<rect class="s1" x="441.0" y="348" width="1.0" height="14"/>
+<text class="ink2" x="432.0" y="359.0" font-size="11" text-anchor="end">6</text>
+<text class="ink2" x="448.0" y="359.0" font-size="11" text-anchor="start">6</text>
+<line class="axis" x1="440" y1="82" x2="440" y2="372"/>
+<text class="ink" x="432.0" y="390.0" font-size="12" text-anchor="end" font-weight="600">70,561 removed</text>
+<text class="ink" x="448.0" y="390.0" font-size="12" text-anchor="start" font-weight="600">47,226 added</text>
+<text class="ink2" x="432.0" y="406.0" font-size="11" text-anchor="end">22,496 of them in moved files</text>
+<text class="ink2" x="448.0" y="406.0" font-size="11" text-anchor="start">22,472 of them in moved files</text>
+</svg>
